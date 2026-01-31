@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matias | Digital Architect</title>
+    <meta name="description"
+        content="Portafolio profesional de Matias, desarrollador full-stack y especialista en seguridad.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">MATIdev<span>.</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#hero" class="active">Inicio</a></li>
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="glow-bg glow-1"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="role">&lt;Code /&gt; & Design</span>
+                <h1>Matias <br><span class="typing-text"></span><span class="cursor">|</span></h1>
+                <p>Creando experiencias digitales que desafían la gravedad. Minimalismo, código limpio y diseño de alto
+                    impacto.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Explorar Trabajo</a>
+                    <a href="#contact" class="btn btn-outline">Iniciar Misión</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/programador.jpg" alt="Matias Foto" draggable="false">
+            </div>
+        </div>
+        <div class="glow-bg glow-2"></div>
+        <canvas id="space-canvas"></canvas>
+    </section>
+
+    <section id="about" class="section">
+        <canvas id="network-canvas" class="bg-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">Sobre Mí</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Soy un apasionado por la tecnología y la programación. Mi enfoque está en crear soluciones
+                        digitales que no solo funcionen, sino que deleiten a los usuarios. Me especializo en el
+                        desarrollo frontend y backend, siempre buscando la perfección en cada línea de código.</p>
+                    <p>Con experiencia en diversas tecnologías modernas, me adapto rápidamente a nuevos desafíos. Mi
+                        objetivo es construir productos que marquen la diferencia.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Cisco Networking</span>
+                        <span class="skill-tag">SQL & NoSQL</span>
+                        <span class="skill-tag">Ethical Hacking</span>
+                        <span class="skill-tag">Cybersecurity</span>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>+3</h3>
+                        <p>Años de Experiencia</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>+20</h3>
+                        <p>Proyectos Completados</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+        <canvas id="matrix-canvas" class="bg-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-preview terminal-preview">
+                        <img src="images/E commerce.jpg" alt="E-Commerce Core">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Core</h3>
+                        <p>API RESTful con dashboard en tiempo real.</p>
+                        <a href="#" class="btn-link">View Source &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview chart-preview">
+                        <img src="images/finance tacker.jpg" alt="Finance Tracker">
+                    </div>
+                    <div class="project-info">
+                        <h3>Finance Tracker</h3>
+                        <p>Visualización de datos reactiva.</p>
+                        <a href="#" class="btn-link">Analyze &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview abstract-preview">
+                        <img src="images/creative lab.jpg" alt="Creative Lab">
+                    </div>
+                    <div class="project-info">
+                        <h3>Creative Lab</h3>
+                        <p>Experimentos WebGL y UI/UX.</p>
+                        <a href="#" class="btn-link">Explore &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview network-preview">
+                        <img src="images/NetSec Guard.jpg" alt="NetSec Guard">
+                    </div>
+                    <div class="project-info">
+                        <h3>NetSec Guard</h3>
+                        <p>Firewall y monitoreo de red en Python.</p>
+                        <a href="#" class="btn-link">Audit &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview db-preview">
+                        <img src="images/DB Commander.jpg" alt="DB Commander">
+                    </div>
+                    <div class="project-info">
+                        <h3>DB Commander</h3>
+                        <p>Gestor SQL optimizado y seguro.</p>
+                        <a href="#" class="btn-link">Query &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview ai-preview">
+                        <img src="images/AI Assistant.png" alt="AI Assistant">
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Assistant</h3>
+                        <p>Chatbot inteligente con NLP local.</p>
+                        <a href="#" class="btn-link">Chat &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <canvas id="tech-canvas" class="bg-canvas"></canvas>
+        <div class="container">
+            <h2 class="section-title">Mis Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Sitios web modernos, rápidos y responsivos utilizando las últimas tecnologías como HTML5, CSS3, y
+                        React.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Optimización</h3>
+                    <p>Mejora del rendimiento y velocidad de carga para garantizar la mejor experiencia de usuario y
+                        SEO.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Diseño UI/UX</h3>
+                    <p>Interfaces limpias e intuitivas centradas en el usuario, con un enfoque en la estética y la
+                        funcionalidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <canvas id="contact-canvas" class="bg-canvas"></canvas>
+        <div class="container contact-split-layout">
+            <div class="contact-left">
+                <h2 class="minimal-title">Hablemos</h2>
+                <div class="minimal-info">
+                    <p class="role-text">Matias Dev &mdash; Digital Architect</p>
+                    <p class="description-text">
+                        Transformo ideas complejas en código elegante.
+                        Especialista en Backend, Seguridad y Sistemas Escalables.
+                    </p>
+                </div>
+
+                <div class="minimal-actions">
+                    <a href="https://wa.me/51936028001" target="_blank" class="action-link">
+                        <span class="icon-box"><i class="fab fa-whatsapp"></i></span>
+                        <div class="link-details">
+                            <span class="label">WhatsApp</span>
+                            <span class="value">+51 936028001</span>
+                        </div>
+                    </a>
+
+                    <a href="mailto:matiasgff26082006@gmail.com" class="action-link">
+                        <span class="icon-box"><i class="fas fa-envelope"></i></span>
+                        <div class="link-details">
+                            <span class="label">Email</span>
+                            <span class="value">matiasgff26082006@gmail.com</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="minimal-divider"></div>
+
+            <div class="contact-right">
+                <div class="minimal-image-wrapper">
+                    <img src="images/programador2.jpg" alt="Matias" draggable="false">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="modern-footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <h3>Matias</h3>
+                <p>Desarrollador Web y creativo digital.<br>Creando soluciones innovadoras con código.</p>
+            </div>
+            <div class="footer-col links-col">
+                <h4>ENLACES RÁPIDOS</h4>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col social-col">
+                <h4>SÍGUEME</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/gmatflo/" target="_blank" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/matias-flores-a56406346/" target="_blank"
+                        aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Gmatflo" target="_blank" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Matias Dev. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
